@@ -1,4 +1,4 @@
-# Cybersecurity Portfolio (GRC & Vulnerability Management)
+# Cybersecurity & Dat Protection Portfolio
 
 **By Christopher Muriithi** · **Email:** nomiskris@gmail.com · **LinkedIn:** https://www.linkedin.com/in/christopher-mwangi-894265b0 · **GitHub:** https://github.com/ChrisMuriithi
 
